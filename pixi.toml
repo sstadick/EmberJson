@@ -1,6 +1,9 @@
 [workspace]
 authors = ["Brian Grenier <grenierb96@gmail.com>"]
-channels = ["conda-forge", "https://conda.modular.com/max-nightly/"]
+channels = [
+    "https://prefix.dev/conda-forge",
+    "https://conda.modular.com/max-nightly",
+]
 preview = ["pixi-build"]
 description = "A json library for Mojo"
 name = "emberjson"
@@ -30,7 +33,11 @@ name = "emberjson"
 version = "0.2.2"
 
 [package.build]
-backend = { name = "pixi-build-mojo", version = "0.1.*" }
+backend = { name = "pixi-build-mojo", version = "0.*" }
+channels = [
+    "https://prefix.dev/pixi-build-backends",
+    "https://prefix.dev/conda-forge",
+]
 
 [package.host-dependencies]
 mojo-compiler = ">=0.26.1.0.dev2025112105,<0.27"
