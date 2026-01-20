@@ -86,7 +86,7 @@ trait JsonSerializable:
 
             @parameter
             if not is_array:
-                writer.write(field_names[i], ":")
+                writer.write(materialize[field_names[i]](), ":")
 
             # var field = UnsafePointer(to=__struct_field_ref(i, self))
 
